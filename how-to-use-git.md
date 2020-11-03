@@ -1,8 +1,8 @@
 # **Git is your friend !**
 ![github logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)
-1. What is git ?
-2. github.com
-3. GitHub Desktop
+1. [What is git ?](https://github.com/ComteHerrapait/music-reader/wiki/how-to-use-git#3-what-is-git-?)
+2. [github.com](https://github.com/ComteHerrapait/music-reader/wiki/how-to-use-git#3-github.com)
+3. [Github Desktop](https://github.com/ComteHerrapait/music-reader/wiki/how-to-use-git#3-what-is-git-?)
 
 ## 1. What is git ?
 Github is an implemention of git, a version control program. Git can be used in command line interface, but also through different graphic interfaces.
