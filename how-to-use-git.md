@@ -49,3 +49,12 @@ Go ahead and chose it from the list, you can also change the path where it will 
 On this interface you can change the branch you work on and fetch/push in the top bar.  
 The changes you made in the files will also appear. And You can write your commit message in the bottom-left corner.
 
+## 4. Sumary : day to day use
+Once you cloned the repository, there is not much to do when working :  
+* Remember the order : Fetch -> Commit -> Push
+* Commit often to save your work, push when you are sure of yourself (commit are reversible until pushed)
+* Always check the branch you are in (you don't want to mess with your friend's code)
+* Don't merge your branch into the master without a pull-request
+* It is not useful to save your work on your computer by copying your folder, github manages it for you
+* If you want to try something, create a branch (it's free !) you can always delete it afterward (check twice, don't delete your friend's branch)
+* Do **NOT** hesitate to ask questions, git is a **COLLABORATION** tool 😉 
