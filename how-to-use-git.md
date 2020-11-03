@@ -7,7 +7,7 @@
 ## 1. What is git ?
 Github is an implemention of git, a version control program. Git can be used in command line interface, but also through different graphic interfaces.
 ### important terminology : 
-* **Repository** : is a project, it contains the code and much more. All participants are called collaborators.
+* **Repository** (aka _repo_) : is a project, it contains the code and much more. All participants are called collaborators.
 * **Branch** : is a place where you put your code, it can be viewed and used by all collaborators. A Repository can contain multiple branches and the main one is called "master". The branches are isolated one from the others, changes made to one do not affect the others. It is recommanded that each feature is developped on its own branch before merging it to the master branch.
 * **Commit** : is what we call a modification to the content of a branch. The commit contains the changes you made to the code, a title to describe what you did (please use something clear), and a description (optional) if you have more to say. A commit is definitive, but can be reverted if necessary. Before commiting your changes you must elect which ones will be included in your commit, this is called **staging**, staged changes will be inluded in your commit, unstaged changes won't.
 * **push / pull** : are actions to synchronise your computer with the git server (origin). Pull is used to get the state of the server and apply it to your machine. Push sends your work to server, a pull must be executed first to check if you are up to date. **Fetch** is also used to check the differences between your machine and the server
@@ -16,7 +16,22 @@ Github is an implemention of git, a version control program. Git can be used in 
 
 ## 2. github.com
 GitHub.com offers services beyond the simple use of git. First note that there is no practical limitation to the size of a repository.
-test image 1
-![test](resources/wiki-images/capture1.png)
+Upon opening github.com, you'll find this side bar on the left of the page :  
+![sidebar home](https://github.com/ComteHerrapait/music-reader/blob/master/resources/wiki-images/capture3.png)  
+(the logo on the left of the repository name indicate if it is public or private)  
 
+By clicking on the repository name you will see this :  
+![tabs in repository](https://github.com/ComteHerrapait/music-reader/blob/master/resources/wiki-images/capture1.png)  
+* **Code** contains the code, with the file readme.md displayed at the bottom. Note that documentation on github is written using [Markdown (md)](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+![code overview](https://github.com/ComteHerrapait/music-reader/blob/master/resources/wiki-images/capture2.png)  
+* **Issues** are tickets opened by anyone and managed by the collaborators. They represent tasks, features to add, bugs to fix etc
+* **Pull Request** contains the list of pull requests, the open ones need to be reviewed before merging.
+* **Actions** this tab is for automations of processes on the repository.
+* **Projects** this contains projects board, which are essentially post-it boards for agile project management. You should find a basic kanban board for our project. Those board can be automated to use the issues as task.
+* **Wiki** The project wiki is used to store further documetation that did not fit in the readme.md
+* **Security** Is the Security status of the repo, and what you should do to improve it
+* **Insights** Is a statistics page about the project, who participate the most, when, etc...
+* **Settings** repository settings
+  
+NOTE : If all you want to do is contribute, you should not have to open this website (exept for Pull Requests), everything can be done from the GitHub Desktop app (read the following chapter.
 ## 3. GitHub Desktop
