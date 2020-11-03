@@ -3,6 +3,7 @@
 1. [What is git ?](https://github.com/ComteHerrapait/music-reader/wiki/how-to-use-git#1-what-is-git-)
 2. [github.com](https://github.com/ComteHerrapait/music-reader/wiki/how-to-use-git#2-githubcom)
 3. [Github Desktop](https://github.com/ComteHerrapait/music-reader/wiki/how-to-use-git#3-github-desktop)
+4. Sumary : day to day use
 
 ## 1. What is git ?
 Github is an implemention of git, a version control program. Git can be used in command line interface, but also through different graphic interfaces.
@@ -34,4 +35,17 @@ By clicking on the repository name you will see this :
 * **Settings** repository settings
   
 NOTE : If all you want to do is contribute, you should not have to open this website (exept for Pull Requests), everything can be done from the GitHub Desktop app (read the following chapter.
+  
 ## 3. GitHub Desktop
+First, download the application [here](https://desktop.github.com/)  
+Then click on **Current Repository** (or use ctrl+T), you will see a list the repository locally available on your machine.  
+By clicking add you will be able to download a new repo : 
+* Clone Repository : download a repository you already are part of on github.com (it should be displayed [here](github.com))
+* Create New Repository : start from scratch with an empty repository
+* Add Existing Repository : use a repository already downloaded on your disk
+Here you will want to clone **music-reader**  
+Go ahead and chose it from the list, you can also change the path where it will be dowloaded on your disk. You should see this interface :  
+![desktop app](https://github.com/ComteHerrapait/music-reader/blob/master/resources/wiki-images/capture4.png)  
+On this interface you can change the branch you work on and fetch/push in the top bar.  
+The changes you made in the files will also appear. And You can write your commit message in the bottom-left corner.
+
